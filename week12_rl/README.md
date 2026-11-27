@@ -8,9 +8,9 @@
 
 ## Practice
 
-__Part 0 (not graded)__ - intro to gym(nasium) interface - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yandexdataschool/Practical_DL/blob/fall25/week13_rl/intro.ipynb)
+__Part 0 (not graded)__ - intro to gym(nasium) interface - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yandexdataschool/Practical_DL/blob/fall26/week12_rl/intro.ipynb)
 
-__part 1 (5 points)__ - implement REINFORCE with a neural network agent - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yandexdataschool/Practical_DL/blob/fall25/week13_rl/reinforce_pytorch.ipynb)
+__part 1 (5 points)__ - implement REINFORCE with a neural network agent - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yandexdataschool/Practical_DL/blob/fall26/week12_rl/reinforce_pytorch.ipynb)
 
 __part 2 (5-10 points)__ - optional advanced homework: implement either A2C **OR** PPO.
 - A2C aka Advantage Actor Critic (5 points) [`a2c-optional.ipynb`](./a2c-optional.ipynb).
